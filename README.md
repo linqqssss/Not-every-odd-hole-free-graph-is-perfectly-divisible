@@ -1,0 +1,1 @@
+GPT-6.2 Astra found this counterexample to Hoàng’s perfect divisibility conjecture and alone checked the proof. Posted solely to timestamp the author’s independent discovery. If you found it independently around the same time, feel free to say so. Astra also generated the unedited draft, which is hard to read. A paper is in preparation.
